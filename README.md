@@ -50,6 +50,15 @@
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
+<h3 align="center"><img src="docs/media/head_performance.png" width="465" alt="Performance"></h3>
+<p align="center"><strong>With a shader pack</strong>: no measurable change in frame rate<br>
+<strong>Without shaders</strong>: about 0.03 ms more per frame. A frame at 60 fps lasts 16.7 ms</p>
+<p align="center">Only the shore within about 24 blocks is drawn, and parts outside your view are skipped.<br>The wave shape updates about 40 times a second, however high your frame rate is.<br>There are no particles or entities, and nothing runs on the server.</p>
+<p align="center"><sub>Measured with 0.1.13 on one PC: RTX 4080, 1920x1080, render distance 5, one beach. The shader test used a Photon-based pack. Results on other PCs will differ.</sub></p>
+
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+
 <h3 align="center"><img src="docs/media/head_features.png" width="329" alt="Features"></h3>
 <p align="center"><b>Works with shaders</b>: Waves, foam and wet sand all stay visible<br>
 <b>Blends in</b>: Foam follows sunset, night, rain and shaders<br>
@@ -99,6 +108,9 @@ Bliss, BSL, Complementary, Photon 등으로 확인했고, 셰이더가 없어도
 <b>젖습니다</b>: 파도가 닿은 모래는 색이 짙어졌다가 2초쯤 뒤에 마릅니다<br>
 <b>어울립니다</b>: 거품 색이 노을, 밤, 비, 셰이더를 따라갑니다<br>
 <b>해안선을 따라갑니다</b>: 만, 모서리, 모래톱에서 파도가 휘어집니다</p>
+<p align="center"><b>성능</b>: 셰이더를 켰을 때는 프레임 차이를 잴 수 없을 만큼 작았고, 셰이더 없이는 프레임당 약 0.03ms 늘었습니다. 60fps의 한 프레임은 16.7ms입니다.<br>
+가까운 해안만 그리고, 화면 밖은 건너뛰며, 파도 모양은 1초에 약 40번만 새로 계산합니다. 입자나 엔티티는 쓰지 않습니다.<br>
+RTX 4080, 1920x1080, 렌더 거리 5의 한 해변에서 0.1.13으로 잰 값이라 PC마다 다를 수 있습니다.</p>
 <p align="center">파도는 물과 맞닿은 모래와 붉은 모래에 생깁니다. 오버월드의 해변과 바다 바이옴, 기본 해수면 높이(Y 62)에서 플레이어 주변 약 24블록까지 보입니다.<br>
 자갈, 흙, 돌 해안과 강, 호수, 사막에는 생기지 않습니다.</p>
 <p align="center">내 화면에만 적용되는 모드라서 서버에는 필요 없고, 월드도 바뀌지 않습니다. 언제든 빼도 됩니다.<br>
