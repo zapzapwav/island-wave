@@ -4,7 +4,7 @@
 
 <p align="center"><em>Cozy, natural-looking beach waves that work with shaders.</em></p>
 
-<p align="center">Of the wave mods I tried, the ones that rolled in like real water often did not work with shaders.<br>Most of the ones that did show up looked like pictures laid over the shaders, broken into separate pieces.<br><strong>I wanted natural waves and shaders together, so I made Island Wave.</strong></p>
+<p align="center">I love playing with shaders, and I wanted waves that roll in naturally alongside them.<br><strong>So I made Island Wave, with foam that follows the shoreline in one joined line and blends into the light and colours of your shader pack.</strong></p>
 
 <p align="center">The look is inspired by the cozy shores of <em>Animal Crossing: New Horizons</em>.</p>
 
@@ -28,7 +28,7 @@
 
 <h3 align="center"><img src="docs/media/head_rolling_waves.png" width="488" alt="Rolling waves"></h3>
 <p align="center"><img src="docs/media/beach_wide.gif" width="640" alt="Waves rolling in along a wide palm beach"></p>
-<p align="center"><em>Foam at the waterline is one joined line that bends with the shore, not a row of square images.</em></p>
+<p align="center"><em>Foam at the waterline is one joined line that bends with the shore.</em></p>
 <p align="center">The mod works out the shape of each wave as it moves, so the foam at the waterline carries on from block to block.<br>A new wave comes in about every 2.75 seconds, and each one reaches a different distance.</p>
 <p align="center"><img src="docs/media/shores.gif" width="640" alt="Waves on gravel, grass and stone shores and along a dirt cliff"></p>
 <p align="center"><em>Any shore works: gravel, grass, stone, or blocks you placed yourself. Against a cliff, the foam breaks along the wall.</em></p>
@@ -101,9 +101,9 @@
 <details><summary align="center"><b>한국어 설명</b></summary>
 <br>
 <p align="center"><b>셰이더와 함께 쓸 수 있는, 자연스럽고 포근한 해변 파도입니다.</b></p>
-<p align="center">제가 써 본 파도 모드 중에 물처럼 자연스럽게 밀려오는 것은 셰이더와 호환되지 않는 경우가 많았습니다.<br>
-셰이더를 켜도 보이는 것은 대부분 화면 위에 이미지를 띄운 것 같았고, 파도가 조각조각 끊겨 보였습니다.<br>
-셰이더를 쓰면서도 자연스러운 파도를 보고 싶어서 만들었습니다. 모여봐요 동물의 숲의 포근한 바닷가에서 영감을 받았습니다.</p>
+<p align="center">셰이더를 켠 바닷가에서도 자연스럽게 밀려오는 파도를 보고 싶어서 만들었습니다.<br>
+물가의 거품이 끊기지 않고 해안선을 따라 이어지고, 셰이더의 빛과 색에 어우러지도록 하는 데 가장 공을 들였습니다.<br>
+모여봐요 동물의 숲의 포근한 바닷가에서 영감을 받았습니다.</p>
 <p align="center">이미지를 붙이지 않고 파도 모양을 계속 계산해서 그립니다. 그래서 물가의 거품이 블록마다 끊기지 않고 해안선을 따라 이어집니다.</p>
 <p align="center">파도를 셰이더가 화면을 다 그린 뒤에 그려서 셰이더에 가려지지 않습니다. 거품 색은 화면에 보이는 물과 땅에 맞춰서, 노을이나 밤에도 파도만 따로 떠 보이지 않게 했습니다.<br>
 Bliss, BSL, Complementary, Photon 등으로 확인했고, 셰이더가 없어도 됩니다.</p>
