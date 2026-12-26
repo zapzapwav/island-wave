@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.1.15
+
+- Soft wave sounds, timed to the waves you see
+- New settings screen: presets, foam, wave reach, speed, sound and wet ground
+- Wet ground can be whole blocks, a round edge, or off
+- Waves get quieter while AmbientSounds or Dynamic Surroundings plays its own sound of the sea
+- The graphics card now works out the wave shapes, so the processor has less to do
+- Fixed waves being cut off in a straight line near small puddles by the sea. Small puddles no longer make waves
+
+---
+
+- 눈에 보이는 파도에 맞춰 잔잔한 파도 소리가 난다
+- 설정 화면이 생겼다. 프리셋, 거품, 파도 길이, 속도, 소리, 젖은 땅을 고를 수 있다
+- 젖은 땅을 블록 모양, 둥글게, 없음 중에서 고를 수 있다
+- AmbientSounds나 Dynamic Surroundings의 바닷가 소리가 나는 동안 파도 소리가 작아진다
+- 파도 모양을 그래픽카드가 계산해서 CPU가 할 일이 줄었다
+- 바닷가의 작은 웅덩이 근처에서 파도가 일직선으로 잘리던 문제를 고쳤다. 작은 웅덩이에는 파도가 생기지 않는다
+
 ## 0.1.14
 
 First public release. / 첫 공개 버전입니다.
