@@ -2,11 +2,11 @@
 
 <p align="center"><a href="https://neoforged.net"><img src="https://img.shields.io/badge/Minecraft-1.21.1-62B47A?style=for-the-badge" alt="Minecraft 1.21.1"></a> <a href="https://neoforged.net"><img src="https://img.shields.io/badge/NeoForge-21.1.1%2B-F16436?style=for-the-badge" alt="NeoForge 21.1.1+"></a> <img src="https://img.shields.io/badge/Client%20side-only-5B7FA6?style=for-the-badge" alt="Client side only"> <img src="https://img.shields.io/badge/Shaders-supported-2BA9D6?style=for-the-badge" alt="Shaders supported"> <img src="https://img.shields.io/badge/Modpacks-allowed-2F7D5B?style=for-the-badge" alt="Modpacks allowed"></p>
 
-<p align="center"><em>Beach waves that stay visible with shaders on.</em></p>
+<p align="center"><em>Cozy, natural-looking beach waves that work with shaders.</em></p>
 
-<p align="center"><strong>Some water effects vanish or break once a shader pack is on.<br>Island Wave was made to stay visible.</strong></p>
+<p align="center">Of the wave mods I tried, the ones that rolled in like real water often did not work with shaders.<br>Most of the ones that did show up looked like pictures laid over the shaders, broken into separate pieces.<br><strong>I wanted natural waves and shaders together, so I made Island Wave.</strong></p>
 
-<p align="center">Waves roll onto the sand, break into foam and leave it wet, with shaders or without.</p>
+<p align="center">The look is inspired by the cozy shores of <em>Animal Crossing: New Horizons</em>.</p>
 
 <p align="center"><strong>No other mods</strong> needed &nbsp;&middot;&nbsp; <strong>Your world</strong> is not changed &nbsp;&middot;&nbsp; <strong>Remove it</strong> at any time</p>
 
@@ -22,7 +22,7 @@
 <p align="center"><em>The same beach with six shader packs, and waves in every one.</em></p>
 <p align="center"><img src="docs/media/vanilla.jpg" width="355" alt="A long beach without shaders"> <img src="docs/media/shaders.jpg" width="355" alt="The same beach with shaders"></p>
 <p align="center"><em>Without shaders, and with Bliss.</em></p>
-<p align="center">The waves are drawn after the shader pack has finished the picture, so the pack does not cover them.<br>The foam takes its colours from the water and sand on your screen, so it fits the look of each pack.</p>
+<p align="center">The waves are drawn after the shader pack has finished the picture, so the pack does not cover them.<br>The foam takes its colours from the water and sand on your screen, so it blends in at noon, at sunset and at night.</p>
 <p align="center"><strong>Tested through Iris with</strong><br>Bliss &nbsp;&middot;&nbsp; BSL &nbsp;&middot;&nbsp; BSL Classic &nbsp;&middot;&nbsp; Complementary Unbound and Reimagined &nbsp;&middot;&nbsp; Euphoria Patches<br>Photon &nbsp;&middot;&nbsp; Rethinking Voxels &nbsp;&middot;&nbsp; Spooklementary &nbsp;&middot;&nbsp; Sundial Lite &nbsp;&middot;&nbsp; VanillaPlus &nbsp;&middot;&nbsp; Visual Vibrance</p>
 
 <p>&nbsp;</p>
@@ -30,7 +30,8 @@
 
 <h3 align="center"><img src="docs/media/head_rolling_waves.png" width="488" alt="Rolling waves"></h3>
 <p align="center"><img src="docs/media/beach_wide.gif" width="640" alt="Lines of foam rolling in along a wide beach"></p>
-<p align="center"><em>A new wave comes in about every 2.75 seconds, and each one reaches a different distance.</em></p>
+<p align="center"><em>Foam at the waterline is one joined line that bends with the shore, not a row of square images.</em></p>
+<p align="center">The mod works out the shape of each wave as it moves, so the foam at the waterline carries on from block to block.<br>A new wave comes in about every 2.75 seconds, and each one reaches a different distance.</p>
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
@@ -80,15 +81,18 @@
 <p>&nbsp;</p>
 
 <h3 align="center"><img src="docs/media/head_credits.png" width="271" alt="Credits"></h3>
-<p align="center"><sub>Top clip and the picture next to the one without shaders taken with <a href="https://modrinth.com/shader/bliss-shader">Bliss Shaders</a> by Xonk, an edit of Chocapic13's shaders.<br>Other beach clips taken with <a href="https://modrinth.com/shader/rethinking-voxels">Rethinking Voxels</a> by gri573, and the sunset clip with <a href="https://modrinth.com/shader/complementary-unbound">Complementary Unbound</a> by <a href="https://www.complementary.dev/">Complementary Development</a>.<br>The shaders are not included or needed. Not affiliated with the authors above.<br>All Rights Reserved. You may include the unmodified mod file in any modpack without asking.</sub></p>
+<p align="center"><sub>Top clip and the picture next to the one without shaders taken with <a href="https://modrinth.com/shader/bliss-shader">Bliss Shaders</a> by Xonk, an edit of Chocapic13's shaders.<br>Other beach clips taken with <a href="https://modrinth.com/shader/rethinking-voxels">Rethinking Voxels</a> by gri573, and the sunset clip with <a href="https://modrinth.com/shader/complementary-unbound">Complementary Unbound</a> by <a href="https://www.complementary.dev/">Complementary Development</a>.<br>The shaders are not included or needed. Not affiliated with the authors above or with Nintendo.<br>All Rights Reserved. You may include the unmodified mod file in any modpack without asking.</sub></p>
 
 <p>&nbsp;</p>
 
 <details><summary align="center"><b>한국어 설명</b></summary>
 <br>
-<p align="center"><b>셰이더를 켜도 파도가 보이는 해변 파도 모드입니다.</b><br>
-셰이더를 켜면 사라지거나 깨지는 물 효과가 있어서, 셰이더와 함께 쓸 수 있게 만들었습니다.</p>
-<p align="center">파도를 셰이더가 화면을 다 그린 뒤에 그려서 셰이더에 가려지지 않습니다. 거품 색도 화면에 보이는 물과 모래에 맞춥니다.<br>
+<p align="center"><b>셰이더와 함께 쓸 수 있는, 자연스럽고 포근한 해변 파도입니다.</b></p>
+<p align="center">제가 써 본 파도 모드 중에 물처럼 자연스럽게 밀려오는 것은 셰이더와 호환되지 않는 경우가 많았습니다.<br>
+셰이더를 켜도 보이는 것은 대부분 화면 위에 이미지를 띄운 것 같았고, 파도가 조각조각 끊겨 보였습니다.<br>
+셰이더를 쓰면서도 자연스러운 파도를 보고 싶어서 만들었습니다. 모여봐요 동물의 숲의 포근한 바닷가에서 영감을 받았습니다.</p>
+<p align="center">이미지를 붙이지 않고 파도 모양을 계속 계산해서 그립니다. 그래서 물가의 거품이 블록마다 끊기지 않고 해안선을 따라 이어집니다.</p>
+<p align="center">파도를 셰이더가 화면을 다 그린 뒤에 그려서 셰이더에 가려지지 않습니다. 거품 색은 화면에 보이는 물과 모래에 맞춰서, 노을이나 밤에도 파도만 따로 떠 보이지 않게 했습니다.<br>
 Bliss, BSL, Complementary, Photon 등으로 확인했고, 셰이더가 없어도 됩니다.</p>
 <p align="center"><b>밀려옵니다</b>: 거품 띠가 바다에서 다가옵니다<br>
 <b>부서집니다</b>: 물가에서 거품이 되어 모래 위로 올라옵니다<br>
@@ -101,5 +105,5 @@ Bliss, BSL, Complementary, Photon 등으로 확인했고, 셰이더가 없어도
 다른 모드는 필요 없습니다. 아직 설정 화면은 없습니다.<br>
 버그는 <a href="https://github.com/zapzapwav/island-wave/issues">이슈 페이지</a>에 모드 목록, 사용한 셰이더, <code>logs/latest.log</code>를 함께 올려 알려 주세요.<br>
 수정하지 않은 모드 파일은 허락을 구하지 않고 모드팩에 넣어도 됩니다.<br>
-이미지에 쓴 셰이더의 제작자들과는 관계가 없습니다.</p>
+이미지에 쓴 셰이더의 제작자들, 닌텐도와는 관계가 없습니다.</p>
 </details>
