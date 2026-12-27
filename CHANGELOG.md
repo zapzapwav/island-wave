@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.1.16
+
+- Waves are now visible up to 96 blocks away. Before, they ended at about 24
+- New Distance setting, from 24 to 128 blocks
+- Foam lines get a little wider far away, so they do not vanish. Waves close to you look the same
+- The shore is now worked out in small steps, so walking along a beach does not make the game stutter
+
+---
+
+- 파도가 96블록까지 보인다. 전에는 약 24블록에서 끝났다
+- 설정 화면에서 보이는 거리를 24~128블록으로 고를 수 있다
+- 먼 거품 선이 사라져 보이지 않도록 조금 굵어진다. 가까운 파도는 전과 같다
+- 해안 모양을 조금씩 나눠 계산해서 해변을 걸을 때 끊기지 않는다
+
 ## 0.1.15
 
 - Soft wave sounds, timed to the waves you see

@@ -51,10 +51,10 @@
 <p>&nbsp;</p>
 
 <h3 align="center"><img src="docs/media/head_performance.png" width="465" alt="Performance"></h3>
-<p align="center"><strong>With a shader pack</strong>: about 0.06 ms more per frame<br>
+<p align="center"><strong>With a shader pack</strong>: about 0.05 ms more per frame<br>
 <strong>Without shaders</strong>: no measurable change. A frame at 60 fps lasts 16.7 ms</p>
-<p align="center">Only the shore within about 24 blocks is drawn, and parts outside your view are skipped.<br>The graphics card works out the wave shapes, which leaves little work for the processor.<br>There are no particles or entities, and nothing runs on the server.</p>
-<p align="center"><sub>Measured with 0.1.15 on one PC: RTX 4080, 1920x1080, render distance 5, one beach. The shader test used a Photon-based pack. Results on other PCs will differ.</sub></p>
+<p align="center">The shore is worked out in small steps on a thread of its own, so walking along a beach does not make the game stutter.<br>The graphics card works out the wave shapes, which leaves little work for the processor.<br>There are no particles or entities, and nothing runs on the server.</p>
+<p align="center"><sub>Measured with 0.1.16 on one PC: RTX 4080, 1920x1080, render distance 8, waves up to 96 blocks, one beach. The shader test used a Photon-based pack. Results on other PCs will differ.</sub></p>
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
@@ -67,8 +67,9 @@
 <b>Breaks</b>: Waves turn to foam at the waterline, run up flat shores and splash along cliffs<br>
 <b>Soaks</b>: The ground gets wet, then dries again<br>
 <b>Follows the coast</b>: Waves curve around bays, corners and sandbars<br>
+<b>Reaches far</b>: Surf is visible along the shore up to 96 blocks away, or 128 if you choose<br>
 <b>Sounds soft</b>: Quiet wave sounds, timed to the waves you see<br>
-<b>Your choice</b>: A settings screen with presets, foam, wave reach, speed, sound and wet ground</p>
+<b>Your choice</b>: A settings screen with presets, foam, wave reach, speed, distance, sound and wet ground</p>
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
@@ -77,7 +78,7 @@
 <p align="center"><strong>Any solid block</strong> next to the sea: sand, gravel, grass, dirt, stone, planks and more<br>
 <strong>Beaches and sea shores</strong> of the Overworld. Rivers, inland lakes and small puddles stay still<br>
 <strong>Normal sea level</strong>, with the water surface at Y 62<br>
-<strong>Within about 24 blocks</strong> of you, fading out at the edge</p>
+<strong>Within 96 blocks</strong> of you by default, fading out at the edge. Never beyond your render distance</p>
 <p align="center">Seas and beaches from biome mods work too, if the biome has the <code>#minecraft:is_beach</code> or <code>#minecraft:is_ocean</code> tag.</p>
 
 <p>&nbsp;</p>
@@ -114,11 +115,12 @@ Bliss, BSL, Complementary, Photon 등으로 확인했고, 셰이더가 없어도
 <b>어울립니다</b>: 거품 색이 노을, 밤, 비, 셰이더를 따라갑니다<br>
 <b>해안선을 따라갑니다</b>: 만, 모서리, 모래톱에서 파도가 휘어집니다<br>
 <b>들립니다</b>: 눈에 보이는 파도에 맞춰 잔잔한 소리가 납니다<br>
-<b>고를 수 있습니다</b>: 설정 화면에서 프리셋, 거품, 파도 길이, 속도, 소리, 젖은 땅을 바꿀 수 있습니다</p>
-<p align="center"><b>성능</b>: 셰이더를 켰을 때는 프레임당 약 0.06ms 늘었고, 셰이더 없이는 차이를 잴 수 없을 만큼 작았습니다. 60fps의 한 프레임은 16.7ms입니다.<br>
-가까운 해안만 그리고, 화면 밖은 건너뜁니다. 파도 모양은 그래픽카드가 계산해서 CPU가 할 일이 적습니다. 입자나 엔티티는 쓰지 않습니다.<br>
-RTX 4080, 1920x1080, 렌더 거리 5의 한 해변에서 0.1.15로 잰 값이라 PC마다 다를 수 있습니다.</p>
-<p align="center">파도는 바다와 맞닿은 해안이면 블록 종류와 상관없이 생깁니다. 오버월드의 기본 해수면 높이(Y 62)에서 플레이어 주변 약 24블록까지 보입니다.<br>
+<b>멀리까지 이어집니다</b>: 해안선을 따라 96블록까지 파도가 보이고, 128블록까지 늘릴 수 있습니다<br>
+<b>고를 수 있습니다</b>: 설정 화면에서 프리셋, 거품, 파도 길이, 속도, 보이는 거리, 소리, 젖은 땅을 바꿀 수 있습니다</p>
+<p align="center"><b>성능</b>: 셰이더를 켰을 때는 프레임당 약 0.05ms 늘었고, 셰이더 없이는 차이를 잴 수 없을 만큼 작았습니다. 60fps의 한 프레임은 16.7ms입니다.<br>
+해안 모양은 조금씩 나눠 계산해서 해변을 걸어도 끊기지 않고, 화면 밖은 건너뜁니다. 파도 모양은 그래픽카드가 계산해서 CPU가 할 일이 적습니다. 입자나 엔티티는 쓰지 않습니다.<br>
+RTX 4080, 1920x1080, 렌더 거리 8, 파도 거리 96블록의 한 해변에서 0.1.16으로 잰 값이라 PC마다 다를 수 있습니다.</p>
+<p align="center">파도는 바다와 맞닿은 해안이면 블록 종류와 상관없이 생깁니다. 오버월드의 기본 해수면 높이(Y 62)에서 기본으로 플레이어 주변 96블록까지 보이고, 렌더 거리보다 멀리는 보이지 않습니다.<br>
 강, 내륙 호수, 작은 웅덩이에는 생기지 않습니다.</p>
 <p align="center">내 화면에만 적용되는 모드라서 서버에는 필요 없고, 월드도 바뀌지 않습니다. 언제든 빼도 됩니다.<br>
 다른 모드는 필요 없습니다. 설정은 모드 목록에서 Island Wave를 고르고 설정을 누르면 열립니다.<br>
