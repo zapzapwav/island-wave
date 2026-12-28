@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.1.17
+
+- Now also for Fabric 1.21.1, Forge 1.20.1 and Fabric 1.20.1
+- The waves, sounds and settings are the same in every version
+- NeoForge 1.21.1: same waves as 0.1.16, only the code was reorganised
+
+---
+
+- 패브릭 1.21.1, 포지 1.20.1, 패브릭 1.20.1에서도 쓸 수 있다
+- 파도, 소리, 설정은 모든 버전에서 같다
+- 네오포지 1.21.1은 0.1.16과 파도가 같고 코드만 정리했다
+
 ## 0.1.16
 
 - Waves are now visible up to 96 blocks away. Before, they ended at about 24
