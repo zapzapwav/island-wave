@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.1.19
+
+- Waves no longer disappear next to slabs placed in the water, or on beaches made of slabs
+- Slabs that lie on top of the shore stop the waves, like full blocks do
+- Coasts that are connected to the ocean but lie in a land biome now have waves too. Rivers, lakes and swamps stay still
+- Fabric: fixed the mod info file, so launchers and sites can read the name, version and description
+
+0.1.18 was not released. Its fix for the Fabric files is part of 0.1.19.
+
+---
+
+- 물속에 놓인 반블록 옆이나 반블록으로 만든 해변에서 파도가 사라지지 않는다
+- 해변 위에 놓인 반블록은 일반 블록처럼 파도를 막는다
+- 바다와 이어졌지만 육지 바이옴에 속한 해안에도 파도가 친다. 강, 호수, 늪은 그대로 잔잔하다
+- 패브릭: 모드 정보 파일을 고쳐 런처와 사이트가 이름, 버전, 설명을 읽을 수 있다
+
+0.1.18은 공개하지 않았다. 패브릭 파일을 고친 내용은 0.1.19에 들어 있다.
+
 ## 0.1.17
 
 - Now also for Fabric 1.21.1, Forge 1.20.1 and Fabric 1.20.1
