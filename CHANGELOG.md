@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.1.21
+
+- New setting, Wave Style: Smooth (default), Pixel or Big Pixel. The pixel styles draw the foam and the edge of the waves in blocky pixels to match Minecraft's textures
+- Fixed waves disappearing up close on mud, soul sand and full snow layers
+
+0.1.20 was not released. Its Wave Style setting is part of 0.1.21.
+
+---
+
+- 새 설정 파도 모양: 부드럽게(기본값), 픽셀, 큰 픽셀. 픽셀은 거품과 파도 가장자리를 마인크래프트 텍스처에 어울리는 네모난 픽셀로 그린다
+- 진흙, 영혼 모래, 8겹 눈 위에서 가까이 가면 파도가 사라지던 문제를 고쳤다
+
+0.1.20은 공개하지 않았다. 파도 모양 설정은 0.1.21에 들어 있다.
+
 ## 0.1.19
 
 - Waves no longer disappear next to slabs placed in the water, or on beaches made of slabs
